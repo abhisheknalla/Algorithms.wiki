@@ -8,15 +8,15 @@ Hi, I am Abhishek Nalla, a 2nd year Btech student from IIIT Hyderabad. I have ch
 3. I added commented code and Readme files for the following algorithms:
   * Fast Fourier Transform
   * kth Prime Factor
-  * Checking overflow on integer multiplication.**
+  * Checking overflow on integer multiplication.
 
 4. Then I added 4 DP algorithms as part of issue #117.
 
 5. The following algorithms were merged along with Readme files as part of PR#204.
-  a) Rod Cutting Problem
- b) Min Cost Path between vertices
-  c) Subset Sum
-  d) Ugly Numbers
+  * Rod Cutting Problem
+  * Min Cost Path between vertices
+  * Subset Sum
+  * Ugly Numbers
 
 
 **## What I hope to do further**
