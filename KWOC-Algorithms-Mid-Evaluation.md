@@ -6,17 +6,17 @@ Hi, I am Abhishek Nalla, a 2nd year Btech student from IIIT Hyderabad. I have ch
 2. I coded up 5 Math algorithms, 3 were deemed complex enough to merge PR#147.
 
 3. I added commented code and Readme files for the following algorithms:
- # a) Fast Fourier Transform
+ **# a) Fast Fourier Transform
  # b) kth Prime Factor
- # c) Checking overflow on integer multiplication.
+ # c) Checking overflow on integer multiplication.**
 
 4. Then I added 4 DP algorithms as part of issue #117.
 
 5. The following algorithms were merged along with Readme files as part of PR#204.
- # a) Rod Cutting Problem
+ **# a) Rod Cutting Problem
  # b) Min Cost Path between vertices
  # c) Subset Sum
- # d) Ugly Numbers
+ # d) Ugly Numbers**
 
 
 **# What I hope to do further**
