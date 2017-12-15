@@ -1,4 +1,4 @@
-Hi, I am Abhishek Nalla, a 2nd year Btech student from IIIT Hyderabad. I have chosen to contribute to this project as Algorithms is something that interests me vastly. I also want to improve help make these algorithms more accessible. I also wanted to get introduced to the concept of Open Source.
+Hi, I am Abhishek Nalla, a 2nd year Btech student from IIIT Hyderabad. I have chosen to contribute to this project as Algorithms is something that interests me vastly. I also want to  help make these algorithms more accessible. I also wanted to get introduced to the concept of Open Source.
 
 **## Contributions Until Today**
 1. I opened up issues #116 and #117 to add Mathematical and DP algorithms.
