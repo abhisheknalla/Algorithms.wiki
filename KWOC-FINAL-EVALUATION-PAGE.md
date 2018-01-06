@@ -1,3 +1,3 @@
-# ** KWoC - Kharagpur Winter Of Code **
+# **KWoC - Kharagpur Winter Of Code **
 
 **About KWoC**
