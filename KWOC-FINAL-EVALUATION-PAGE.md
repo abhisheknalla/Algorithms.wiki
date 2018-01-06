@@ -26,3 +26,18 @@ going. Finally,
 after going through the all the projects I chose the ideal
 project that I could work on: PLAYING WITH ALGORITHMS. 
 I also chose to contribute to Smvdu-Algorithms.
+
+**About the Project**
+
+The project was to create a GitHub repository to store
+implementation of some of the famous Data Structures and
+Algorithms (mainly in C/C++/Java/Python) for everyone to learn and
+contribute.
+It was mentored by Prateek Chanda (prateekkol21@gmail.com)
+
+GitHub Username of Mentor: prateekiiest
+
+GitHub Account Link of Mentor: https://github.com/prateekiiest
+
+GitHub Link of Project Repository: https://github.com/codeIIEST/Algorithms
+
