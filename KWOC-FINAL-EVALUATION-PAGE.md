@@ -82,6 +82,19 @@ link: https://github.com/codeIIEST/Algorithms/pull/248
 
 link: https://github.com/codeIIEST/Algorithms/pull/239
 
+As Part Of KWoC, I also contrbuted code to Smvdu-Algos Project,
+
+a)Issues:
+1. Issue #132. Add Greedy Algorithms.
+
+link: https://github.com/khanchi97/Smvdu-Algos/issues/132
+
+b)Pull Requests:
+1. Pull Request #136. I added 6 Greedy Algorithms.
+
+link: https://github.com/khanchi97/Smvdu-Algos/pull/136
+
+
 **Summary**
 
 After participating in KHARAGPUR WINTER of CODE I’ve learnt a lot
