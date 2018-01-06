@@ -39,5 +39,20 @@ GitHub Username of Mentor: prateekiiest
 
 GitHub Account Link of Mentor: https://github.com/prateekiiest
 
+
+**Summary**
+
+After participating in KHARAGPUR WINTER of CODE I’ve learnt a lot
+about how open source projects work and how to contribute to such
+projects. The project I chose helped me in deepening my knowledge about
+programming languages like C, C++, Java, and Python.
+I always kept myself in contact with the mentor and listened to
+whatever he told me and tried my best to resolve any issue that he
+assigned me to. Finally, Thanks to the people at Kharagpur open source society for
+organizing Kharagpur Winter of code especially for the students who
+want to get warmed up preparation for Google Summer of code’
+2018 and are eager to learn how to contribute to open source
+community.
+
 GitHub Link of Project Repository: https://github.com/codeIIEST/Algorithms
 
