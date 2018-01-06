@@ -48,14 +48,18 @@ added were erased on the 12th of December because of which my commit history wen
 
 Issues raised by me:
 1. Issue #118 Maths Algorithms.
+link: https://github.com/codeIIEST/Algorithms/issues/118
 2. Issues #116 and #117 for Dynamic Programming were lost.
+link: https://github.com/codeIIEST/Algorithms/issues/117
 3. Issues #236 for Greedy Algorithms.
+link: https://github.com/codeIIEST/Algorithms/issues/236
 
 Pull Requests Submitted:
 1. Pull Request #129 was merged in which I added 3 Maths algorithms(high priority).
 2. Pull Request #147 was merged in which I added 2 more Maths algorithms
 3. Pull Request #204 was merged in which I added 4 Dynamic Programming Algorithms.
 4. Pull Request #248 which was not merged in which I added 6 Greedy Algorithms.
+5. Pull Request #239 which was also not merged because it did not pass required coding standards.
 
 **Summary**
 
