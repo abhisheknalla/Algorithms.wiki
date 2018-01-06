@@ -41,6 +41,21 @@ GitHub Username of Mentor: prateekiiest
 
 GitHub Account Link of Mentor: https://github.com/prateekiiest
 
+**My Contributions**
+
+I started contrbuting from the 7th of December. Some of my intitial commits(I believe around 300 lines of code)
+added were erased on the 12th of December because of which my commit history went to zero lines. So I immediately started working on more issues to pass my Mid Evaluations.
+
+Issues raised by me:
+1. Issue #118 Maths Algorithms.
+2. Issues #116 and #117 for Dynamic Programming were lost.
+3. Issues #236 for Greedy Algorithms.
+
+Pull Requests Submitted:
+1. Pull Request #129 was merged in which I added 3 Maths algorithms(high priority).
+2. Pull Request #147 was merged in which I added 2 more Maths algorithms
+3. Pull Request #204 was merged in which I added 4 Dynamic Programming Algorithms.
+4. Pull Request #248 which was not merged in which I added 6 Greedy Algorithms.
 
 **Summary**
 
