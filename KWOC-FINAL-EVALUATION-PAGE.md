@@ -13,7 +13,9 @@ Summer of Code being one of them.
 My name is Abhishek Nalla. I’m currently studying in 2nd year of
 a 4 year program of Computer Science Engineering degree in 
 International Institute of Information Technology, Hyderabad.
+
 GitHub username: abhisheknalla
+
 GitHub link: https://github.com/abhisheknalla
 
 ****
