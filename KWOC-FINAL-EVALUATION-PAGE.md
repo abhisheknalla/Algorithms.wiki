@@ -47,29 +47,37 @@ I started contrbuting from the 7th of December. Some of my intitial commits(I be
 added were erased on the 12th of December because of which my commit history went to zero lines. So I immediately started working on more issues to pass my Mid Evaluations.
 
 a) Issues raised by me:
+
 1. Issue #118 Maths Algorithms.
 
 link: https://github.com/codeIIEST/Algorithms/issues/118
+
 2. Issues #116 and #117 for Dynamic Programming were lost.
 
 link: https://github.com/codeIIEST/Algorithms/issues/117
+
 3. Issues #236 for Greedy Algorithms.
 
 link: https://github.com/codeIIEST/Algorithms/issues/236
 
 b) Pull Requests Submitted:
+
 1. Pull Request #129 was merged in which I added 3 Maths algorithms(high priority).
 
 link: https://github.com/codeIIEST/Algorithms/pull/129
+
 2. Pull Request #147 was merged in which I added 2 more Maths algorithms.
 
 link: https://github.com/codeIIEST/Algorithms/pull/147
+
 3. Pull Request #204 was merged in which I added 4 Dynamic Programming Algorithms.
 
 link: https://github.com/codeIIEST/Algorithms/pull/204
+
 4. Pull Request #248 which was not merged in which I added 6 Greedy Algorithms.
 
 link: https://github.com/codeIIEST/Algorithms/pull/248
+
 5. Pull Request #239 which was also not merged because it did not pass required coding standards.
 
 link: https://github.com/codeIIEST/Algorithms/pull/239
