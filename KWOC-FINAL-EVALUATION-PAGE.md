@@ -1,6 +1,7 @@
 # **KWoC - Kharagpur Winter Of Code**
 
 **About KWoC**
+
 Kharagpur Winter of Code is a 5-week long online program for the
 students, who are new to open source software development. The
 program not only helps students to get involved in open source, but
