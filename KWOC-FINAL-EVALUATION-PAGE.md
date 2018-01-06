@@ -18,4 +18,11 @@ GitHub username: abhisheknalla
 
 GitHub link: https://github.com/abhisheknalla
 
-****
+**Project**
+
+Choosing the project was a very challenging task for me as I was new
+to open source. I wanted the project be easy enough to get me
+going. At first it was confusing because I was excited and wanted to just take part in anything possible, but later I realized that most of
+the projects are based on languages that I’m yet to learn. Finally,
+after going through the projects page 20-30 times I found the ideal
+project that I could work on: PLAYING WITH ALGORITHMS. I also chose to contribute to Smvdu-Algorithms.
