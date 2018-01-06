@@ -18,6 +18,7 @@ GitHub username: abhisheknalla
 
 GitHub link: https://github.com/abhisheknalla
 
+
 **Project**
 
 Choosing the project was a very challenging task for me as I was new
@@ -26,6 +27,7 @@ going. Finally,
 after going through the all the projects I chose the ideal
 project that I could work on: PLAYING WITH ALGORITHMS. 
 I also chose to contribute to Smvdu-Algorithms.
+
 
 **About the Project**
 
